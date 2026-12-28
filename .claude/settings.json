@@ -1,0 +1,6 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [{"hooks":[{"type":"command","command":"python3 \"$CLAUDE_PROJECT_DIR/scripts/sdd.py\" hook"}]}],
+    "PreToolUse": [{"matcher":"Read|Glob|Grep|Write|Edit|NotebookEdit|Bash","hooks":[{"type":"command","command":"python3 \"$CLAUDE_PROJECT_DIR/scripts/sdd.py\" hook"}]}]
+  }
+}
